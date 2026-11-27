@@ -3,7 +3,7 @@
 
 <img src="generated/header.svg?v=cb1a39d9" width="100%" alt="Abdul Haq Khalid: FULL-STACK SOFTWARE ENGINEER · AI &amp; AGENTIC SYSTEMS">
 
-<a href="https://linkedin.com/in/ah-khalid1"><img src="generated/btn-linkedin.svg?v=a4d2a1a3" height="42" alt="LINKEDIN"></a>&nbsp;<a href="https://www.upwork.com/freelancers/~01c3313d815786df4e"><img src="generated/btn-upwork.svg?v=0bf76ec8" height="42" alt="UPWORK"></a>&nbsp;<a href="https://www.fiverr.com/abdulhaq9"><img src="generated/btn-fiverr.svg?v=e579a405" height="42" alt="FIVERR"></a>
+<a href="https://ahkos.vercel.app"><img src="generated/btn-portfolio.svg?v=dbd24dec" height="42" alt="AHKOS PORTFOLIO"></a>&nbsp;<a href="https://linkedin.com/in/ah-khalid1"><img src="generated/btn-linkedin.svg?v=a4d2a1a3" height="42" alt="LINKEDIN"></a>&nbsp;<a href="https://www.upwork.com/freelancers/~01c3313d815786df4e"><img src="generated/btn-upwork.svg?v=0bf76ec8" height="42" alt="UPWORK"></a>&nbsp;<a href="https://www.fiverr.com/abdulhaq9"><img src="generated/btn-fiverr.svg?v=e579a405" height="42" alt="FIVERR"></a>
 
 </div>
 
@@ -19,15 +19,15 @@
 
 <img src="generated/section-featured.svg?v=cd1d6b24" width="100%" alt="Featured work">
 
-<img src="generated/project-ahkos.svg?v=c6da1bf0" width="100%" alt="ahkOS: This site: A Cyberpunk 2077 &amp; Edgerunners inspired OS-Type portfolio site that contains details about myself, career, education, achievements, skills, projects, designs, and my contact links.">
+<a href="https://ahkos.vercel.app/?open=projects&amp;id=ahkos"><img src="generated/project-ahkos.svg?v=0fe670e0" width="100%" alt="ahkOS: This site: A Cyberpunk 2077 &amp; Edgerunners inspired OS-Type portfolio site that contains details about myself, career, education, achievements, skills, projects, designs, and my contact links."></a>
 <br><br>
-<a href="https://drive.google.com/file/d/1C9qx9_O6ElU-l7P6vSQVk1ueCx2uG5ra/view?usp=sharing"><img src="generated/project-pulse.svg?v=4e777d21" width="100%" alt="Pulse - E-Commerce Analytics: Pulse is a web-based application that ingests e-commerce data and performs cleaning, transformation, aggregation, and optimization, then derives analytics, insights, predictions, and forecasts from it. It is built on a Big Data stack, Python and Apache Spark are the core frameworks, alongside ReactJS and FastAPI."></a>
+<a href="https://ahkos.vercel.app/?open=projects&amp;id=pulse"><img src="generated/project-pulse.svg?v=8c5a5b4d" width="100%" alt="Pulse - E-Commerce Analytics: Pulse is a web-based application that ingests e-commerce data and performs cleaning, transformation, aggregation, and optimization, then derives analytics, insights, predictions, and forecasts from it. It is built on a Big Data stack, Python and Apache Spark are the core frameworks, alongside ReactJS and FastAPI."></a>
 <br><br>
-<a href="https://drive.google.com/file/d/1q0mJ7Gsc_ohaSuSUVuksGnJY219CHNvy/view"><img src="generated/project-headless-shopify-e-commerce-site.svg?v=df26bab3" width="100%" alt="Headless Shopify E-Commerce Site: A full-featured, server-rendered fashion e-commerce storefront built with Next.js 15 (App Router) and powered by the Shopify Storefront API. It was developed to demonstrate a production-style headless commerce architecture: server actions for data mutations, NextAuth-based authentication (Google OAuth + Shopify customer credentials), a persistent shopping cart, live product search/filtering, and a full customer account/profile/orders experience."></a>
+<a href="https://ahkos.vercel.app/?open=projects&amp;id=headless-shopify-e-commerce-site"><img src="generated/project-headless-shopify-e-commerce-site.svg?v=18a6908c" width="100%" alt="Headless Shopify E-Commerce Site: A full-featured, server-rendered fashion e-commerce storefront built with Next.js 15 (App Router) and powered by the Shopify Storefront API. It was developed to demonstrate a production-style headless commerce architecture: server actions for data mutations, NextAuth-based authentication (Google OAuth + Shopify customer credentials), a persistent shopping cart, live product search/filtering, and a full customer account/profile/orders experience."></a>
 
 <img src="generated/section-building.svg?v=d0648910" width="100%" alt="Currently building">
 
-<img src="generated/building.svg?v=5b572548" width="100%" alt="Currently building: SplitLive, Code Compass, ShiftPilot, CountryBrief">
+<a href="https://ahkos.vercel.app/?open=projects"><img src="generated/building.svg?v=5b572548" width="100%" alt="Currently building: SplitLive, Code Compass, ShiftPilot, CountryBrief"></a>
 
 <img src="generated/section-stack.svg?v=3c4aee53" width="100%" alt="Tech stack">
 
@@ -39,13 +39,13 @@
 
 <img src="generated/section-activity.svg?v=20886283" width="100%" alt="GitHub activity">
 
-<img src="generated/activity.svg?v=c7f6e528" width="100%" alt="GitHub activity">
+<img src="generated/activity.svg?v=5903f096" width="100%" alt="GitHub activity">
 
 <div align="center">
 
 <img src="generated/footer.svg?v=d0184cd0" width="100%" alt="Have a product to build, an AI feature to add, or a system that needs to scale? Let's talk.">
 
-<a href="https://linkedin.com/in/ah-khalid1"><img src="generated/btn-linkedin.svg?v=a4d2a1a3" height="42" alt="LINKEDIN"></a>&nbsp;<a href="https://www.upwork.com/freelancers/~01c3313d815786df4e"><img src="generated/btn-upwork.svg?v=0bf76ec8" height="42" alt="UPWORK"></a>&nbsp;<a href="https://www.fiverr.com/abdulhaq9"><img src="generated/btn-fiverr.svg?v=e579a405" height="42" alt="FIVERR"></a>
+<a href="https://ahkos.vercel.app"><img src="generated/btn-portfolio.svg?v=dbd24dec" height="42" alt="AHKOS PORTFOLIO"></a>&nbsp;<a href="https://linkedin.com/in/ah-khalid1"><img src="generated/btn-linkedin.svg?v=a4d2a1a3" height="42" alt="LINKEDIN"></a>&nbsp;<a href="https://www.upwork.com/freelancers/~01c3313d815786df4e"><img src="generated/btn-upwork.svg?v=0bf76ec8" height="42" alt="UPWORK"></a>&nbsp;<a href="https://www.fiverr.com/abdulhaq9"><img src="generated/btn-fiverr.svg?v=e579a405" height="42" alt="FIVERR"></a>
 
 <img src="generated/note.svg?v=2f0b421b" width="100%" alt="This profile rebuilds itself every day from my portfolio's database with GitHub Actions.">
 

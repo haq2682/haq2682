@@ -2,7 +2,7 @@
 
 - **Projects, skills, experience, headline, status, contact links:** edit them in ahkOS Studio. The profile picks them up on the next daily run, or press **Actions > Refresh profile > Run workflow** on GitHub for an instant update.
 - **Pitch, capability cards, engagement table, footer, buttons:** edit `profile.config.mjs` and push. The workflow rebuilds on push.
-- **Portfolio link:** set `portfolioUrl` in `profile.config.mjs`. Project cards and a "AHKOS PORTFOLIO" button then open ahkOS directly.
+- **Portfolio link:** `portfolioUrl` in `profile.config.mjs` (https://ahkos.vercel.app). Project cards and the "AHKOS PORTFOLIO" button open ahkOS directly.
 - **Which projects show where:** `featuredStatuses` (big cards) and `buildingStatuses` (Currently building list) match the project status set in Studio.
 
 ## Run it locally

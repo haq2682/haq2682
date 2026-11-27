@@ -2,8 +2,8 @@
 export default {
   githubLogin: "haq2682",
 
-  // TODO: set the live ahkOS URL; project cards then open the project inside ahkOS
-  portfolioUrl: "",
+  // Live ahkOS URL; project cards open the project inside ahkOS
+  portfolioUrl: "https://ahkos.vercel.app",
 
   // Contact links shown as buttons (titles must match the Contact links in ahkOS Studio)
   buttons: [
