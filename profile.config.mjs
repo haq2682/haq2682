@@ -58,8 +58,30 @@ export default {
 
   howIWork: "I start from the outcome, ship in small reviewed steps with CI/CD on every change, and give clear written updates so you always know where things stand.",
 
-  // Skill Tree groups shown in the tech stack panel, in this order
-  stackGroups: ["fullstack", "aieng", "dataeng", "devops", "database-administration", "mldl"],
+  // Tech stack panel: [name, icon file in assets/icons]
+  techStack: [
+    { title: "LANGUAGES", color: "yel", items: [["JavaScript", "javascript"], ["TypeScript", "typescript"], ["Python", "python"]] },
+    {
+      title: "FULL-STACK",
+      color: "grn",
+      items: [["React", "react"], ["Next.js", "nextjs"], ["Node.js", "nodejs"], ["Express", "express"], ["Tailwind", "tailwind"], ["FastAPI", "fastapi"], ["Django", "django"]],
+    },
+    {
+      title: "AI & AGENTS",
+      color: "vio",
+      items: [["OpenAI", "openai"], ["LangChain", "langchain"], ["CrewAI", "crewai"], ["MCP", "mcp"], ["Hugging Face", "huggingface"], ["Ollama", "ollama"]],
+    },
+    {
+      title: "DATABASES",
+      color: "red",
+      items: [["PostgreSQL", "postgresql"], ["MongoDB", "mongodb"], ["MySQL", "mysql"], ["Redis", "redis"], ["Supabase", "supabase"], ["Qdrant", "qdrant"]],
+    },
+    {
+      title: "DATA ENGINEERING",
+      color: "blu",
+      items: [["Spark", "spark"], ["Kafka", "kafka"], ["Airflow", "airflow"], ["Databricks", "databricks"], ["Pandas", "pandas"]],
+    },
+  ],
 
   // Project statuses for each section
   featuredStatuses: ["LIVE"],

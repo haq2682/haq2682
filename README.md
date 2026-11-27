@@ -13,6 +13,10 @@
 
 <img src="generated/capabilities.svg?v=2212a6ed" width="100%" alt="What I deliver: full-stack products, ai-powered features, data platforms, cloud &amp; devops">
 
+<img src="generated/section-stack.svg?v=3c4aee53" width="100%" alt="Tech stack">
+
+<img src="generated/stack.svg?v=4795ce66" width="100%" alt="Tech stack: languages: JavaScript, TypeScript, Python; full-stack: React, Next.js, Node.js, Express, Tailwind, FastAPI, Django; ai &amp; agents: OpenAI, LangChain, CrewAI, MCP, Hugging Face, Ollama; databases: PostgreSQL, MongoDB, MySQL, Redis, Supabase, Qdrant; data engineering: Spark, Kafka, Airflow, Databricks, Pandas">
+
 <img src="generated/section-engage.svg?v=22b2938b" width="100%" alt="Ways to work together">
 
 <img src="generated/engage.svg?v=d5817977" width="100%" alt="Full-time role: A full-stack and AI engineer who owns features from idea to production. Contract or freelance: A product or feature built end to end, billed by milestone or monthly. AI integration: An assistant, RAG search or AI agent added to a product you already have. Scale and modernize: A slow or fragile system rebuilt so it holds up as usage grows. How I work: I start from the outcome, ship in small reviewed steps with CI/CD on every change, and give clear written updates so you always know where things stand.">
@@ -29,17 +33,13 @@
 
 <a href="https://ahkos.vercel.app/?open=projects"><img src="generated/building.svg?v=5b572548" width="100%" alt="Currently building: SplitLive, Code Compass, ShiftPilot, CountryBrief"></a>
 
-<img src="generated/section-stack.svg?v=3c4aee53" width="100%" alt="Tech stack">
-
-<img src="generated/stack.svg?v=b55cc6f3" width="100%" alt="Tech stack grouped by skill area">
-
 <img src="generated/section-experience.svg?v=4de10179" width="100%" alt="Experience">
 
 <img src="generated/experience.svg?v=385e0c06" width="100%" alt="Experience timeline">
 
 <img src="generated/section-activity.svg?v=20886283" width="100%" alt="GitHub activity">
 
-<img src="generated/activity.svg?v=72c16910" width="100%" alt="GitHub activity">
+<img src="generated/activity.svg?v=5e3839a1" width="100%" alt="GitHub activity">
 
 <div align="center">
 

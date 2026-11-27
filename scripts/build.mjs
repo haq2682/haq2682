@@ -71,7 +71,7 @@ async function main() {
     header: save("header.svg", headerSvg(portfolio, config)),
     capabilities: save("capabilities.svg", capabilitiesSvg(portfolio, config)),
     building: save("building.svg", buildingSvg(building)),
-    stack: save("stack.svg", stackSvg(portfolio, config)),
+    stack: save("stack.svg", stackSvg(config)),
     experience: save("experience.svg", experienceSvg(portfolio)),
     activity: save("activity.svg", activitySvg(github)),
     brief: save("brief.svg", briefSvg(config)),
