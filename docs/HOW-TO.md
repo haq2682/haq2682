@@ -1,0 +1,18 @@
+# Updating the profile
+
+- **Projects, skills, experience, headline, status, contact links:** edit them in ahkOS Studio. The profile picks them up on the next daily run, or press **Actions > Refresh profile > Run workflow** on GitHub for an instant update.
+- **Pitch, capability cards, engagement table, footer, buttons:** edit `profile.config.mjs` and push. The workflow rebuilds on push.
+- **Portfolio link:** set `portfolioUrl` in `profile.config.mjs`. Project cards and a "AHKOS PORTFOLIO" button then open ahkOS directly.
+- **Which projects show where:** `featuredStatuses` (big cards) and `buildingStatuses` (Currently building list) match the project status set in Studio.
+
+## Run it locally
+
+```
+SUPABASE_URL=... SUPABASE_ANON_KEY=... GITHUB_TOKEN=$(gh auth token) node scripts/build.mjs
+scripts/preview-readme.sh preview.png   # renders README.md like GitHub and screenshots it (also writes preview.html)
+```
+
+## Repository secrets (Settings > Secrets and variables > Actions)
+
+- `SUPABASE_URL`: the ahkOS Supabase project URL.
+- `SUPABASE_ANON_KEY`: the public anon key (the same one the website ships to browsers; it can only read public tables).
