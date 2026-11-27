@@ -1,15 +1,14 @@
 # GitHub profile (haq2682) design
 
 ## Intent
-A GitHub profile README in the ahkOS cyberpunk style. Main readers: founders and CEOs of software houses and
-software development businesses. They should leave thinking "this engineer can take our client projects end to end,
-add the AI features our clients ask for, and fit into our delivery process", and know how to engage him.
-Recruiters are a secondary audience and are served by the same content.
+A GitHub profile README in the ahkOS cyberpunk style. Anyone reading it (founders, hiring
+managers, recruiters) should leave knowing that he focuses on outcomes and builds AI-powered, scalable software and apps,
+and how to work with him.
 
 ## Goals
 - Same look as ahkOS: classic theme colours, Tektur / Chakra Petch / Share Tech Mono, insignia, neon frames, glitch and scanline motion.
 - Content comes from the ahkOS database (Option C): profile, experience, projects, project skills, skill tree. Adding or editing in Studio updates GitHub on the next daily run.
-- Clear engagement options for software houses: full-time remote, contract / dedicated developer, white-label delivery.
+- Clear ways to work together: full-time role, contract or freelance, AI integration, scale and modernize.
 - Works on the GitHub mobile app (SVGs scale down; key copy also exists as real text).
 
 ## Non-goals / anti-goals
@@ -32,8 +31,8 @@ C. B + project, skill, experience and profile cards generated from the ahkOS dat
 ## Sections
 1. Boot header: insignia, name glitch, role line, OPEN TO OPPORTUNITIES chip, location and time zone.
 2. Link buttons: portfolio, LinkedIn, Upwork, Fiverr.
-3. Pitch to software houses (real text).
-4. "What I bring to your team": four capability cards.
+3. Outcome-focused pitch (real text).
+4. "What I deliver": four capability cards.
 5. Engagement models (real text table).
 6. Featured projects (LIVE), one card per project with screenshot, skills, link.
 7. Currently building (IN DEVELOPMENT / PLANNED): the AI and agentic work.

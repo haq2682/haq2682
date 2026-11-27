@@ -17,46 +17,46 @@ export default {
   timeZone: "UTC+5",
 
   pitch: [
-    "I build the products your clients pay for, and the AI features they are now asking for.",
-    "Software houses bring me in to take client work from spec to deployment: web, mobile and desktop apps, the APIs and databases behind them, and AI that does real work (assistants grounded in company documents, agents that use tools, and automated workflows). I keep delivery clean with tests, CI/CD, readable code and clear updates, so your team never has to guess where things stand.",
+    "I build AI-powered, scalable software and apps, and I measure my work by the outcomes it delivers.",
+    "Every project starts with the result it has to achieve: less manual work, faster workflows, better decisions from data, or a product people keep coming back to. From there I build the whole system to get there: web, mobile and desktop apps, the APIs and databases behind them, AI that does real work (assistants grounded in your own documents, agents that use tools, and automated workflows), and the cloud setup that keeps it fast and reliable as it grows.",
   ],
 
   // Capability cards; `group` picks the Skill Tree group whose top skills show as chips
   capabilities: [
     {
-      title: "FULL-STACK DELIVERY",
+      title: "FULL-STACK PRODUCTS",
       color: "grn",
       group: "fullstack",
-      lines: ["Web, mobile and desktop apps from UI to API to DB", "Fits the stacks agencies sell to clients", "Clean handover: docs, tests, readable code"],
+      lines: ["Web, mobile and desktop apps from UI to API to DB", "Built to scale as users and data grow", "Tested, documented and easy to maintain"],
     },
     {
-      title: "AI & AGENTIC FEATURES",
+      title: "AI-POWERED FEATURES",
       color: "vio",
       group: "aieng",
-      lines: ["Assistants and RAG over client documents", "Agents with tool calling and MCP servers", "LLM workflows that automate real tasks"],
+      lines: ["Assistants and RAG over your own documents", "Agents with tool calling and MCP servers", "LLM workflows that remove manual work"],
     },
     {
       title: "DATA PLATFORMS",
       color: "yel",
       group: "dataeng",
-      lines: ["Pipelines that ingest, clean and model data", "Analytics, dashboards and forecasting", "Batch and streaming at scale"],
+      lines: ["Pipelines that ingest, clean and model data", "Analytics, dashboards and forecasting", "Insights that drive real decisions"],
     },
     {
       title: "CLOUD & DEVOPS",
       color: "blu",
       group: "devops",
-      lines: ["Containers, Kubernetes and GitOps", "CI/CD that tests and ships every change", "Monitoring so issues surface early"],
+      lines: ["Containers, Kubernetes and GitOps", "CI/CD that tests and ships every change", "Monitoring that keeps systems reliable"],
     },
   ],
 
   engagements: [
-    ["Full-time remote", "Join your team as a full-stack and AI engineer, on your stack and your process."],
-    ["Dedicated developer", "Own a client project for you, billed monthly or by milestone."],
-    ["White-label delivery", "Build features or whole products under your brand, for your clients."],
-    ["AI add-on", "Add an assistant, RAG search or agent to a product you have already shipped."],
+    ["Full-time role", "A full-stack and AI engineer who owns features from idea to production."],
+    ["Contract or freelance", "A product or feature built end to end, billed by milestone or monthly."],
+    ["AI integration", "An assistant, RAG search or AI agent added to a product you already have."],
+    ["Scale and modernize", "A slow or fragile system rebuilt so it holds up as usage grows."],
   ],
 
-  howIWork: "Agile and Scrum with Jira, small reviewed pull requests, written async updates, and flexible hours to overlap with your team.",
+  howIWork: "I start from the outcome, ship in small reviewed steps with CI/CD on every change, and give clear written updates so you always know where things stand.",
 
   // Skill Tree groups shown in the tech stack panel, in this order
   stackGroups: ["fullstack", "aieng", "dataeng", "devops", "database-administration", "mldl"],
@@ -65,5 +65,5 @@ export default {
   featuredStatuses: ["LIVE"],
   buildingStatuses: ["IN DEVELOPMENT", "PLANNED"],
 
-  footer: "Running a software house and need an extra pair of hands, or an AI feature your client keeps asking about? Let's talk.",
+  footer: "Have a product to build, an AI feature to add, or a system that needs to scale? Let's talk.",
 };

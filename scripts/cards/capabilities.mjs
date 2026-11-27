@@ -1,4 +1,4 @@
-// "What I bring to your team": four capability cards, each with the top Skill Tree skills of its group.
+// "What I deliver": four capability cards, each with the top Skill Tree skills of its group.
 import { backdrop, chipRows, color, escapeXml, frame, scanCss, svgDocument } from "../svg.mjs";
 
 const WIDTH = 900;
@@ -34,5 +34,5 @@ export function capabilitiesSvg({ skills }, config) {
   const rows = Math.ceil(config.capabilities.length / 2);
   const height = rows * CARD_HEIGHT + (rows - 1) * GAP;
   const body = backdrop(WIDTH, height) + config.capabilities.map((capability, i) => card(capability, i, skills)).join("\n");
-  return svgDocument({ width: WIDTH, height, fonts: ["tektur-700", "chakra-400", "mono-400"], css: scanCss(height), body, title: "What I bring to your team" });
+  return svgDocument({ width: WIDTH, height, fonts: ["tektur-700", "chakra-400", "mono-400"], css: scanCss(height), body, title: "What I deliver" });
 }

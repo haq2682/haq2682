@@ -7,24 +7,24 @@
 
 </div>
 
-<img src="generated/section-brief.svg?v=2667526f" width="100%" alt="Built for software houses">
+<img src="generated/section-brief.svg?v=fef85d2f" width="100%" alt="Outcomes first">
 
-**I build the products your clients pay for, and the AI features they are now asking for.**
+**I build AI-powered, scalable software and apps, and I measure my work by the outcomes it delivers.**
 
-Software houses bring me in to take client work from spec to deployment: web, mobile and desktop apps, the APIs and databases behind them, and AI that does real work (assistants grounded in company documents, agents that use tools, and automated workflows). I keep delivery clean with tests, CI/CD, readable code and clear updates, so your team never has to guess where things stand.
+Every project starts with the result it has to achieve: less manual work, faster workflows, better decisions from data, or a product people keep coming back to. From there I build the whole system to get there: web, mobile and desktop apps, the APIs and databases behind them, AI that does real work (assistants grounded in your own documents, agents that use tools, and automated workflows), and the cloud setup that keeps it fast and reliable as it grows.
 
-<img src="generated/capabilities.svg?v=5bfa3b0b" width="100%" alt="What I bring to your team: full-stack delivery, ai &amp; agentic features, data platforms, cloud &amp; devops">
+<img src="generated/capabilities.svg?v=2212a6ed" width="100%" alt="What I deliver: full-stack products, ai-powered features, data platforms, cloud &amp; devops">
 
 <img src="generated/section-engage.svg?v=22b2938b" width="100%" alt="Ways to work together">
 
 | How we can work | What you get |
 |---|---|
-| **Full-time remote** | Join your team as a full-stack and AI engineer, on your stack and your process. |
-| **Dedicated developer** | Own a client project for you, billed monthly or by milestone. |
-| **White-label delivery** | Build features or whole products under your brand, for your clients. |
-| **AI add-on** | Add an assistant, RAG search or agent to a product you have already shipped. |
+| **Full-time role** | A full-stack and AI engineer who owns features from idea to production. |
+| **Contract or freelance** | A product or feature built end to end, billed by milestone or monthly. |
+| **AI integration** | An assistant, RAG search or AI agent added to a product you already have. |
+| **Scale and modernize** | A slow or fragile system rebuilt so it holds up as usage grows. |
 
-**How I work:** Agile and Scrum with Jira, small reviewed pull requests, written async updates, and flexible hours to overlap with your team.
+**How I work:** I start from the outcome, ship in small reviewed steps with CI/CD on every change, and give clear written updates so you always know where things stand.
 
 <img src="generated/section-featured.svg?v=cd1d6b24" width="100%" alt="Featured work">
 
@@ -52,7 +52,7 @@ Software houses bring me in to take client work from spec to deployment: web, mo
 
 <div align="center">
 
-### Running a software house and need an extra pair of hands, or an AI feature your client keeps asking about? Let's talk.
+### Have a product to build, an AI feature to add, or a system that needs to scale? Let's talk.
 
 <a href="https://linkedin.com/in/ah-khalid1"><img src="generated/btn-linkedin.svg?v=a4d2a1a3" height="42" alt="LINKEDIN"></a>&nbsp;<a href="https://www.upwork.com/freelancers/~01c3313d815786df4e"><img src="generated/btn-upwork.svg?v=0bf76ec8" height="42" alt="UPWORK"></a>&nbsp;<a href="https://www.fiverr.com/abdulhaq9"><img src="generated/btn-fiverr.svg?v=e579a405" height="42" alt="FIVERR"></a>
 

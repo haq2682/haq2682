@@ -32,13 +32,13 @@ ${buttons(buttonList)}
 
 </div>
 
-${image(images.sectionBrief, "Built for software houses")}
+${image(images.sectionBrief, "Outcomes first")}
 
 **${config.pitch[0]}**
 
 ${config.pitch.slice(1).join("\n\n")}
 
-${image(images.capabilities, "What I bring to your team: " + config.capabilities.map((c) => c.title.toLowerCase()).join(", "))}
+${image(images.capabilities, "What I deliver: " + config.capabilities.map((c) => c.title.toLowerCase()).join(", "))}
 
 ${image(images.sectionEngage, "Ways to work together")}
 

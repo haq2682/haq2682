@@ -45,7 +45,7 @@ function makeButtons(links) {
 
 function makeSections(featuredCount, buildingCount) {
   return {
-    sectionBrief: save("section-brief.svg", sectionSvg("// SYS.BRIEF", "Built for software houses", "grn")),
+    sectionBrief: save("section-brief.svg", sectionSvg("// SYS.BRIEF", "Outcomes first", "grn")),
     sectionEngage: save("section-engage.svg", sectionSvg("// ENGAGEMENT.MODES", "Ways to work together", "yel")),
     sectionFeatured: save("section-featured.svg", sectionSvg(`// C:\\PROJECTS · ${featuredCount} LIVE`, "Featured work", "red")),
     sectionBuilding: save("section-building.svg", sectionSvg(`// BUILD.QUEUE · ${buildingCount} IN PROGRESS`, "Currently building", "vio")),
