@@ -9,10 +9,12 @@ import { capabilitiesSvg } from "./cards/capabilities.mjs";
 import { buildingSvg, projectCardSvg } from "./cards/projects.mjs";
 import { experienceSvg, stackSvg } from "./cards/stack.mjs";
 import { activitySvg } from "./cards/activity.mjs";
+import { bannerSvg, briefSvg, engageSvg } from "./cards/text.mjs";
 import { buildReadme, imageUrl } from "./readme.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const OUT_DIR = new URL("generated/", ROOT);
+const NOTE = "This profile rebuilds itself every day from my portfolio's database with GitHub Actions.";
 
 // Writes one SVG and returns its README image URL.
 function save(name, content) {
@@ -72,6 +74,10 @@ async function main() {
     stack: save("stack.svg", stackSvg(portfolio, config)),
     experience: save("experience.svg", experienceSvg(portfolio)),
     activity: save("activity.svg", activitySvg(github)),
+    brief: save("brief.svg", briefSvg(config)),
+    engage: save("engage.svg", engageSvg(config)),
+    footer: save("footer.svg", bannerSvg(config.footer, { size: 21 })),
+    note: save("note.svg", bannerSvg(NOTE, { size: 14, font: "chakra-400", opacity: 0.6 })),
     ...makeSections(featured.length, building.length),
   };
   const buildingLink = config.portfolioUrl ? `${config.portfolioUrl}/?open=projects` : null;

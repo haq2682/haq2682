@@ -9,22 +9,13 @@
 
 <img src="generated/section-brief.svg?v=fef85d2f" width="100%" alt="Outcomes first">
 
-**I build AI-powered, scalable software and apps, and I measure my work by the outcomes it delivers.**
-
-Every project starts with the result it has to achieve: less manual work, faster workflows, better decisions from data, or a product people keep coming back to. From there I build the whole system to get there: web, mobile and desktop apps, the APIs and databases behind them, AI that does real work (assistants grounded in your own documents, agents that use tools, and automated workflows), and the cloud setup that keeps it fast and reliable as it grows.
+<img src="generated/brief.svg?v=d40494b4" width="100%" alt="I build AI-powered, scalable software and apps, and I measure my work by the outcomes it delivers. Every project starts with the result it has to achieve: less manual work, faster workflows, better decisions from data, or a product people keep coming back to. From there I build the whole system to get there: web, mobile and desktop apps, the APIs and databases behind them, AI that does real work (assistants grounded in your own documents, agents that use tools, and automated workflows), and the cloud setup that keeps it fast and reliable as it grows.">
 
 <img src="generated/capabilities.svg?v=2212a6ed" width="100%" alt="What I deliver: full-stack products, ai-powered features, data platforms, cloud &amp; devops">
 
 <img src="generated/section-engage.svg?v=22b2938b" width="100%" alt="Ways to work together">
 
-| How we can work | What you get |
-|---|---|
-| **Full-time role** | A full-stack and AI engineer who owns features from idea to production. |
-| **Contract or freelance** | A product or feature built end to end, billed by milestone or monthly. |
-| **AI integration** | An assistant, RAG search or AI agent added to a product you already have. |
-| **Scale and modernize** | A slow or fragile system rebuilt so it holds up as usage grows. |
-
-**How I work:** I start from the outcome, ship in small reviewed steps with CI/CD on every change, and give clear written updates so you always know where things stand.
+<img src="generated/engage.svg?v=d5817977" width="100%" alt="Full-time role: A full-stack and AI engineer who owns features from idea to production. Contract or freelance: A product or feature built end to end, billed by milestone or monthly. AI integration: An assistant, RAG search or AI agent added to a product you already have. Scale and modernize: A slow or fragile system rebuilt so it holds up as usage grows. How I work: I start from the outcome, ship in small reviewed steps with CI/CD on every change, and give clear written updates so you always know where things stand.">
 
 <img src="generated/section-featured.svg?v=cd1d6b24" width="100%" alt="Featured work">
 
@@ -52,10 +43,10 @@ Every project starts with the result it has to achieve: less manual work, faster
 
 <div align="center">
 
-### Have a product to build, an AI feature to add, or a system that needs to scale? Let's talk.
+<img src="generated/footer.svg?v=d0184cd0" width="100%" alt="Have a product to build, an AI feature to add, or a system that needs to scale? Let's talk.">
 
 <a href="https://linkedin.com/in/ah-khalid1"><img src="generated/btn-linkedin.svg?v=a4d2a1a3" height="42" alt="LINKEDIN"></a>&nbsp;<a href="https://www.upwork.com/freelancers/~01c3313d815786df4e"><img src="generated/btn-upwork.svg?v=0bf76ec8" height="42" alt="UPWORK"></a>&nbsp;<a href="https://www.fiverr.com/abdulhaq9"><img src="generated/btn-fiverr.svg?v=e579a405" height="42" alt="FIVERR"></a>
 
-<sub>This profile rebuilds itself every day from my portfolio's database with GitHub Actions.</sub>
+<img src="generated/note.svg?v=2f0b421b" width="100%" alt="This profile rebuilds itself every day from my portfolio's database with GitHub Actions.">
 
 </div>
