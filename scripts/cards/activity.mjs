@@ -7,8 +7,8 @@ const LANGUAGE_COLORS = ["grn", "blu", "vio", "yel", "red", "w"];
 
 function statTile(x, label, value, accent) {
   const c = color(accent);
-  return `<text x="${x}" y="62" class="tk" font-weight="900" font-size="30" fill="${c}">${escapeXml(value.toLocaleString("en-US"))}</text>
-<text x="${x}" y="84" class="mo" font-size="11" letter-spacing="2" fill="${color("w")}" fill-opacity=".6">${escapeXml(label)}</text>`;
+  return `<text x="${x}" y="62" class="disp" font-weight="900" font-size="30" fill="${c}">${escapeXml(value.toLocaleString("en-US"))}</text>
+<text x="${x}" y="84" class="mono" font-size="11" letter-spacing="2" fill="${color("w")}" fill-opacity=".6">${escapeXml(label)}</text>`;
 }
 
 // Intensity 0-4 from a day's count, relative to the busiest day.
@@ -48,9 +48,9 @@ function languageBar(languages, y) {
     const c = color(LANGUAGE_COLORS[i]);
     parts.push(`<rect x="${x}" y="${y}" width="${Math.max(2, width - 2)}" height="8" fill="${c}"/>`);
     const label = `${name} ${Math.round((bytes / total) * 100)}%`;
-    parts.push(`<rect x="${labelX}" y="${y + 24}" width="8" height="8" fill="${c}"/><text x="${labelX + 14}" y="${y + 32}" class="mo" font-size="11.5" fill="${color("w")}" fill-opacity=".75">${escapeXml(label)}</text>`);
+    parts.push(`<rect x="${labelX}" y="${y + 24}" width="8" height="8" fill="${c}"/><text x="${labelX + 14}" y="${y + 32}" class="mono" font-size="11.5" fill="${color("w")}" fill-opacity=".75">${escapeXml(label)}</text>`);
     x += width;
-    labelX += textWidth(label, "mono-400", 11.5) + 34;
+    labelX += textWidth(label, "mono", 11.5) + 34;
   });
   return parts.join("");
 }
@@ -67,11 +67,11 @@ export function activitySvg(github) {
     .join("\n");
   const defs = `<defs><linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="${color("grn")}" stop-opacity="0"/><stop offset="1" stop-color="${color("grn")}" stop-opacity=".35"/></linearGradient></defs>`;
   const body = `${backdrop(WIDTH, HEIGHT)}${frame(0, 0, WIDTH, HEIGHT, "grn")}${defs}
-<text x="26" y="28" class="mo" font-size="11.5" letter-spacing="2.5" fill="${color("grn")}" fill-opacity=".75">// GITHUB TELEMETRY · UPDATED DAILY</text>
+<text x="26" y="28" class="mono" font-size="11.5" letter-spacing="2.5" fill="${color("grn")}" fill-opacity=".75">// GITHUB TELEMETRY · UPDATED DAILY</text>
 ${tiles}
 ${grid.svg}
-<text x="26" y="244" class="mo" font-size="11.5" letter-spacing="2.5" fill="${color("w")}" fill-opacity=".55">TOP LANGUAGES · PUBLIC REPOS</text>
+<text x="26" y="244" class="mono" font-size="11.5" letter-spacing="2.5" fill="${color("w")}" fill-opacity=".55">TOP LANGUAGES · PUBLIC REPOS</text>
 ${languageBar(github.languages, 258)}`;
   const css = `.scan{display:none}.sweep{animation:sweep 5s linear infinite}@keyframes sweep{to{transform:translateX(${grid.gridWidth + 30}px)}}`;
-  return svgDocument({ width: WIDTH, height: HEIGHT, fonts: ["tektur-900", "mono-400"], css, body, title: `${github.contributions} contributions in the last year across ${github.repos} public repositories` });
+  return svgDocument({ width: WIDTH, height: HEIGHT, fonts: ["display", "mono"], css, body, title: `${github.contributions} contributions in the last year across ${github.repos} public repositories` });
 }

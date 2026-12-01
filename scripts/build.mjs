@@ -77,7 +77,7 @@ async function main() {
     brief: save("brief.svg", briefSvg(config)),
     engage: save("engage.svg", engageSvg(config)),
     footer: save("footer.svg", bannerSvg(config.footer, { size: 21 })),
-    note: save("note.svg", bannerSvg(NOTE, { size: 14, font: "chakra-400", opacity: 0.6 })),
+    note: save("note.svg", bannerSvg(NOTE, { size: 14, font: "body-400", opacity: 0.6 })),
     ...makeSections(featured.length, building.length),
   };
   const buildingLink = config.portfolioUrl ? `${config.portfolioUrl}/?open=projects` : null;

@@ -4,13 +4,12 @@ import { readFileSync } from "node:fs";
 const FONT_DIR = new URL("../assets/fonts/", import.meta.url);
 const METRICS = JSON.parse(readFileSync(new URL("metrics.json", FONT_DIR), "utf8"));
 
-// The font files and the CSS family/weight each one provides
+// The font files and the CSS family/weight each one provides. Russo One has a single weight, so it serves every heading weight without faux bold.
 const FONTS = {
-  "tektur-900": { family: "Tektur", weight: 900 },
-  "tektur-700": { family: "Tektur", weight: 700 },
-  "chakra-400": { family: "Chakra", weight: 400 },
-  "chakra-600": { family: "Chakra", weight: 600 },
-  "mono-400": { family: "Mono", weight: 400 },
+  display: { family: "Display", weight: "100 900" },
+  "body-400": { family: "Body", weight: 400 },
+  "body-600": { family: "Body", weight: 600 },
+  mono: { family: "Mono", weight: 400 },
 };
 
 // Default ahkOS Classic colours; replaced by the database's default theme on each build
@@ -34,6 +33,13 @@ export function textWidth(text, font, size, letterSpacing = 0) {
   return total;
 }
 
+// Largest font size (down to `minSize`) at which `text` fits on one line of `maxWidth`.
+export function fitFontSize(text, font, size, maxWidth, letterSpacing = 0, minSize = size * 0.6) {
+  let fitted = size;
+  while (fitted > minSize && textWidth(text, font, fitted, letterSpacing) > maxWidth) fitted -= 0.5;
+  return fitted;
+}
+
 // Splits text into lines that fit `maxWidth`; the last line ends with "..." when `maxLines` cuts it short.
 export function wrapText(text, font, size, maxWidth, maxLines = 99) {
   const lines = [];
@@ -54,7 +60,7 @@ export function wrapText(text, font, size, maxWidth, maxLines = 99) {
 }
 
 function fontFaces(fontKeys) {
-  return fontKeys
+  return [...new Set(fontKeys)]
     .map((key) => {
       const data = readFileSync(new URL(key + ".woff2", FONT_DIR)).toString("base64");
       const { family, weight } = FONTS[key];
@@ -66,7 +72,7 @@ function fontFaces(fontKeys) {
 // A complete SVG file. Animations stop for people who ask for reduced motion.
 export function svgDocument({ width, height, fonts, css = "", body, title }) {
   const style = `${fontFaces(fonts)}
-.tk{font-family:Tektur,sans-serif}.ch{font-family:Chakra,sans-serif}.mo{font-family:Mono,monospace}
+.disp{font-family:Display,sans-serif}.body{font-family:Body,sans-serif}.mono{font-family:Mono,monospace;font-variant-ligatures:none}
 ${css}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeXml(title)}">
@@ -94,10 +100,10 @@ export function frame(x, y, w, h, accent, cut = 14) {
 export function chip(x, y, text, accent, size = 12) {
   const c = color(accent);
   const label = String(text).toUpperCase();
-  const width = Math.round(textWidth(label, "mono-400", size, 0.8) + 18);
+  const width = Math.round(textWidth(label, "mono", size, 0.8) + 18);
   const height = size + 12;
   const svg = `<g><rect x="${x}" y="${y}" width="${width}" height="${height}" fill="${c}" fill-opacity=".09" stroke="${c}" stroke-opacity=".5"/>
-<text x="${x + 9}" y="${y + size + 3}" class="mo" font-size="${size}" letter-spacing=".8" fill="${c}">${escapeXml(label)}</text></g>`;
+<text x="${x + 9}" y="${y + size + 3}" class="mono" font-size="${size}" letter-spacing=".8" fill="${c}">${escapeXml(label)}</text></g>`;
   return { svg, width, height };
 }
 
@@ -119,6 +125,18 @@ export function chipRows(x, y, maxWidth, texts, accent, size = 12, gap = 7) {
     rowHeight = placed.height;
   }
   return { svg: parts.join("\n"), height: texts.length ? cursorY - y + rowHeight : 0 };
+}
+
+// Like chipRows, but keeps to `maxRows` rows by swapping the overflow for a "+N MORE" chip.
+export function limitedChipRows(x, y, maxWidth, texts, accent, size, gap, maxRows) {
+  const rowCount = (list) => Math.round((chipRows(0, 0, maxWidth, list, accent, size, gap).height + gap) / (size + 12 + gap));
+  let shown = texts.length;
+  let list = texts;
+  while (shown > 1 && rowCount(list) > maxRows) {
+    shown -= 1;
+    list = [...texts.slice(0, shown), `+${texts.length - shown} more`];
+  }
+  return chipRows(x, y, maxWidth, list, accent, size, gap);
 }
 
 // Faint grid and moving scanline used behind most panels.

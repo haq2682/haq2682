@@ -6,7 +6,7 @@ managers, recruiters) should leave knowing that he focuses on outcomes and build
 and how to work with him.
 
 ## Goals
-- Same look as ahkOS: classic theme colours, Tektur / Chakra Petch / Share Tech Mono, insignia, neon frames, glitch and scanline motion.
+- Same look as ahkOS: classic theme colours, Russo One / Titillium Web / Fira Code, insignia, neon frames, glitch and scanline motion.
 - Content comes from the ahkOS database (Option C): profile, experience, projects, project skills, skill tree. Adding or editing in Studio updates GitHub on the next daily run.
 - Clear ways to work together: full-time role, contract or freelance, AI integration, scale and modernize.
 - Works on the GitHub mobile app (SVGs scale down; key copy also exists as real text).
