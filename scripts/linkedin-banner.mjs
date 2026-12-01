@@ -15,7 +15,7 @@ const CONTENT_RIGHT = 1288;
 // Text and insignia areas where the circuitry stays quiet (no pulses or part labels)
 const CLEAR_AREAS = [
   { x0: CONTENT_LEFT - 40, x1: CONTENT_RIGHT + 30, y0: 44, y1: 330 },
-  { x0: 1318, x1: 1576, y0: 98, y1: 300 },
+  { x0: 1310, x1: 1584, y0: 94, y1: 306 },
 ];
 const OUT_DIR = new URL("../linkedin/", import.meta.url);
 const ICON_DIR = new URL("../assets/icons/", import.meta.url);
@@ -51,12 +51,12 @@ function headline() {
 
 function textBlock() {
   const role = config.headerRole;
-  const size = fitFontSize(role, "mono", 18, CONTENT_RIGHT - CONTENT_LEFT - 20, 1.5);
+  const size = fitFontSize(role, "mono", 22, CONTENT_RIGHT - CONTENT_LEFT - 20, 1.5);
   return `<text x="${CONTENT_LEFT + 2}" y="68" class="mono" font-size="14" letter-spacing="3" fill="${color("red")}">// ABDUL HAQ KHALID</text>
 ${headline()}
-<text x="${CONTENT_LEFT + 2}" y="204" class="mono" font-size="${size}" letter-spacing="1.5" fill="${color("w")}" fill-opacity=".82">${escapeXml(role)}</text>
-<line x1="${CONTENT_LEFT}" y1="222" x2="${CONTENT_RIGHT}" y2="222" stroke="${color("grn")}" stroke-opacity=".3"/>
-<rect x="${CONTENT_LEFT}" y="221" width="90" height="3" fill="${color("grn")}"/>`;
+<text x="${CONTENT_LEFT + 2}" y="208" class="mono" font-size="${size}" letter-spacing="1.5" fill="${color("w")}" fill-opacity=".82">${escapeXml(role)}</text>
+<line x1="${CONTENT_LEFT}" y1="226" x2="${CONTENT_RIGHT}" y2="226" stroke="${color("grn")}" stroke-opacity=".3"/>
+<rect x="${CONTENT_LEFT}" y="225" width="90" height="3" fill="${color("grn")}"/>`;
 }
 
 // One skill group: a coloured label over a row of icon tiles.
@@ -86,16 +86,16 @@ function skillRow() {
 function sidePanel() {
   const left = 1330;
   const url = "AHKOS.VERCEL.APP";
-  const urlWidth = textWidth(url, "mono", 13, 2);
+  const urlWidth = textWidth(url, "mono", 22, 1);
   const urlX = left + 118 - urlWidth / 2;
-  const groupHeight = 136 + 16 + 24;
+  const groupHeight = 136 + 16 + 36;
   const top = Math.round((28 + HEIGHT - 30) / 2 - groupHeight / 2);
   const boxY = top + 136 + 16;
   return `<defs><mask id="ins"><image href="${INSIGNIA}" x="${left}" y="${top}" width="236" height="136"/></mask>
 <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <g filter="url(#glow)"><rect x="${left}" y="${top}" width="236" height="136" fill="${color("grn")}" mask="url(#ins)"/></g>
-<rect x="${urlX - 12}" y="${boxY}" width="${urlWidth + 22}" height="24" fill="${color("k")}" stroke="${color("grn")}" stroke-opacity=".5"/>
-<text x="${urlX}" y="${boxY + 17}" class="mono" font-size="13" letter-spacing="2" fill="${color("grn")}">${url}</text>`;
+<rect x="${urlX - 12}" y="${boxY}" width="${urlWidth + 22}" height="36" fill="${color("k")}" stroke="${color("grn")}" stroke-opacity=".5"/>
+<text x="${urlX}" y="${boxY + 26}" class="mono" font-size="22" letter-spacing="1" fill="${color("grn")}">${url}</text>`;
 }
 
 function chromeBars() {
