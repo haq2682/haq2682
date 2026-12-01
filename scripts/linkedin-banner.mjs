@@ -52,7 +52,7 @@ function headline() {
 function textBlock() {
   const role = config.headerRole;
   const size = fitFontSize(role, "mono", 18, CONTENT_RIGHT - CONTENT_LEFT - 20, 1.5);
-  return `<text x="${CONTENT_LEFT + 2}" y="68" class="mono" font-size="14" letter-spacing="3" fill="${color("red")}">// OPERATOR PROFILE</text>
+  return `<text x="${CONTENT_LEFT + 2}" y="68" class="mono" font-size="14" letter-spacing="3" fill="${color("red")}">// ABDUL HAQ KHALID</text>
 ${headline()}
 <text x="${CONTENT_LEFT + 2}" y="204" class="mono" font-size="${size}" letter-spacing="1.5" fill="${color("w")}" fill-opacity=".82">${escapeXml(role)}</text>
 <line x1="${CONTENT_LEFT}" y1="222" x2="${CONTENT_RIGHT}" y2="222" stroke="${color("grn")}" stroke-opacity=".3"/>
