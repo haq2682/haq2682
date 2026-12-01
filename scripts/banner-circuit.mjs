@@ -119,7 +119,7 @@ function pulseSvg(route, s, tail, accent) {
     parts.push(`<line x1="${fixed(ax)}" y1="${fixed(ay)}" x2="${fixed(bx)}" y2="${fixed(by)}" stroke="${c}" stroke-opacity="${(1 - i / 8).toFixed(3)}" stroke-width="${fixed(2.6 - i * 0.2)}" stroke-linecap="round"/>`);
   }
   const [hx, hy] = pointAt(route, s);
-  return `<g filter="url(#pulseGlow)">${parts.join("")}</g><circle cx="${fixed(hx)}" cy="${fixed(hy)}" r="2.2" fill="${color("w")}"/>`;
+  return `<g filter="url(#pulseGlow)">${parts.join("")}</g><circle cx="${fixed(hx)}" cy="${fixed(hy)}" r="2.2" fill="${c}"/>`;
 }
 
 // A small grid of vias (plated holes).
@@ -177,19 +177,32 @@ function partLabels(rnd, width, height, count, avoid) {
   return labels.join("");
 }
 
-// Pulses placed where they can be seen: a few tries per route to land the head outside the avoided boxes.
+// Points along a trail, used to keep trails from touching each other.
+function trailSamples(route, s, tail) {
+  return Array.from({ length: 10 }, (_, i) => pointAt(route, s - (tail * i) / 9));
+}
+
+const tooClose = (samples, placed) => samples.some(([x, y]) => placed.some(([px, py]) => Math.hypot(x - px, y - py) < 16));
+
+// Pulses placed where they can be seen: at most one per trace, heads outside the avoided boxes, trails never touching.
 function visiblePulses(rnd, list, count, avoid) {
   const colors = ["grn", "blu", "vio", "red", "yel", "blu"];
   const pulses = [];
+  const placed = [];
+  const used = new Set();
   for (let k = 0; k < list.length && pulses.length < count; k++) {
-    const route = list[(k * 7) % list.length];
-    if (route.length < 130) continue;
+    const index = (k * 7) % list.length;
+    const route = list[index];
+    if (used.has(index) || route.length < 130) continue;
     const tail = 70 + Math.round(rnd() * 50);
     for (let attempt = 0; attempt < 4; attempt++) {
       const s = tail + rnd() * Math.max(0, route.length - tail);
       const [hx, hy] = pointAt(route, s);
-      if (covered(hx, hy, avoid)) continue;
+      const samples = trailSamples(route, s, tail);
+      if (covered(hx, hy, avoid) || tooClose(samples, placed)) continue;
       pulses.push(pulseSvg(route, s, tail, colors[pulses.length % colors.length]));
+      placed.push(...samples);
+      used.add(index);
       break;
     }
   }

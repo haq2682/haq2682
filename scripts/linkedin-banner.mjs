@@ -15,7 +15,7 @@ const CONTENT_RIGHT = 1288;
 // Text and insignia areas where the circuitry stays quiet (no pulses or part labels)
 const CLEAR_AREAS = [
   { x0: CONTENT_LEFT - 40, x1: CONTENT_RIGHT + 30, y0: 44, y1: 330 },
-  { x0: 1318, x1: 1576, y0: 60, y1: 262 },
+  { x0: 1318, x1: 1576, y0: 98, y1: 300 },
 ];
 const OUT_DIR = new URL("../linkedin/", import.meta.url);
 const ICON_DIR = new URL("../assets/icons/", import.meta.url);
@@ -82,15 +82,20 @@ function skillRow() {
   }).join("\n");
 }
 
+// Insignia with the site link under it, centred between the top and bottom bars.
 function sidePanel() {
   const left = 1330;
   const url = "AHKOS.VERCEL.APP";
-  const urlX = left + 118 - textWidth(url, "mono", 13, 2) / 2;
-  return `<defs><mask id="ins"><image href="${INSIGNIA}" x="${left}" y="74" width="236" height="136"/></mask>
+  const urlWidth = textWidth(url, "mono", 13, 2);
+  const urlX = left + 118 - urlWidth / 2;
+  const groupHeight = 136 + 16 + 24;
+  const top = Math.round((28 + HEIGHT - 30) / 2 - groupHeight / 2);
+  const boxY = top + 136 + 16;
+  return `<defs><mask id="ins"><image href="${INSIGNIA}" x="${left}" y="${top}" width="236" height="136"/></mask>
 <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<g filter="url(#glow)"><rect x="${left}" y="74" width="236" height="136" fill="${color("grn")}" mask="url(#ins)"/></g>
-<rect x="${urlX - 12}" y="226" width="${textWidth(url, "mono", 13, 2) + 22}" height="24" fill="${color("k")}" stroke="${color("grn")}" stroke-opacity=".5"/>
-<text x="${urlX}" y="243" class="mono" font-size="13" letter-spacing="2" fill="${color("grn")}">${url}</text>`;
+<g filter="url(#glow)"><rect x="${left}" y="${top}" width="236" height="136" fill="${color("grn")}" mask="url(#ins)"/></g>
+<rect x="${urlX - 12}" y="${boxY}" width="${urlWidth + 22}" height="24" fill="${color("k")}" stroke="${color("grn")}" stroke-opacity=".5"/>
+<text x="${urlX}" y="${boxY + 17}" class="mono" font-size="13" letter-spacing="2" fill="${color("grn")}">${url}</text>`;
 }
 
 function chromeBars() {
