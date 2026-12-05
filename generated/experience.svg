@@ -10,23 +10,23 @@
 <rect width="900" height="372" fill="url(#grid)"/>
 <rect class="scan" x="0" y="-60" width="900" height="60" fill="url(#scan)"/><polygon points="14,0 900,0 900,358 886,372 0,372 0,14" fill="#15f4ee" fill-opacity=".05" stroke="#15f4ee" stroke-opacity=".55" stroke-width="1.2"/>
 <path d="M874 4h22v10 M4 358v10h22" fill="none" stroke="#15f4ee" stroke-width="2"/>
-<line x1="22" y1="0" x2="84" y2="0" stroke="#15f4ee" stroke-width="3"/><line x1="40" y1="48" x2="40" y2="100" stroke="#15f4ee" stroke-opacity=".35" stroke-width="2"/><polygon points="40,28 50,38 40,48 30,38" fill="#15f4ee"/>
+<line x1="22" y1="0" x2="84" y2="0" stroke="#15f4ee" stroke-width="3"/><line x1="40" y1="48" x2="40" y2="100" stroke="#00ff7f" stroke-opacity=".35" stroke-width="2"/><polygon points="40,28 50,38 40,48 30,38" fill="#00ff7f"/>
 <text x="74" y="44" class="disp" font-weight="700" font-size="19" fill="#f1f1f5">Upwork</text>
 <text x="874" y="44" text-anchor="end" class="mono" font-size="12" letter-spacing="1.5" fill="#f1f1f5" fill-opacity=".6">JUL 2026 - NOW</text>
-<text x="74" y="68" class="body" font-weight="600" font-size="15" fill="#15f4ee">Freelance Software Engineer</text>
+<text x="74" y="68" class="body" font-weight="600" font-size="15" fill="#00ff7f">Freelance Software Engineer</text>
 
-<line x1="40" y1="122" x2="40" y2="234" stroke="#a640ff" stroke-opacity=".35" stroke-width="2"/><polygon points="40,102 50,112 40,122 30,112" fill="#a640ff"/>
+<line x1="40" y1="122" x2="40" y2="234" stroke="#00ff7f" stroke-opacity=".35" stroke-width="2"/><polygon points="40,102 50,112 40,122 30,112" fill="#00ff7f"/>
 <text x="74" y="118" class="disp" font-weight="700" font-size="19" fill="#f1f1f5">Nexus Berry</text>
 <text x="874" y="118" text-anchor="end" class="mono" font-size="12" letter-spacing="1.5" fill="#f1f1f5" fill-opacity=".6">MAY 2025 - SEP 2025</text>
-<text x="74" y="142" class="body" font-weight="600" font-size="15" fill="#a640ff">Full-Stack Software Engineer</text>
-<text x="74" y="170" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">Developed and optimized 7 full-stack features for a client's site using Next.js, React, Payload CMS, and PostgreSQL,</text>
-<text x="74" y="190" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">integrating CMS-driven content with responsive frontend interfaces. Reduced P95 API latency by 35% for frequently</text>
-<text x="74" y="210" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">accessed resources by optimizing PostgreSQL queries and Redis caching, minimizing redundant database...</text>
-<polygon points="40,236 50,246 40,256 30,246" fill="#ffe500"/>
+<text x="74" y="142" class="body" font-weight="600" font-size="15" fill="#00ff7f">Full-Stack Software Engineer</text>
+<text x="74" y="170" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">Developed and optimized 7 full-stack features for a client's site using `Next.js, React, Payload CMS, and PostgreSQL`,</text>
+<text x="74" y="190" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">integrating CMS-driven content with responsive frontend interfaces. Reduced API latency for frequently accessed resources</text>
+<text x="74" y="210" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">by optimizing `PostgreSQL queries and Redis caching`, minimizing redundant database operations. Reduced synchronous...</text>
+<polygon points="40,236 50,246 40,256 30,246" fill="#00ff7f"/>
 <text x="74" y="252" class="disp" font-weight="700" font-size="19" fill="#f1f1f5">InternnCraft</text>
 <text x="874" y="252" text-anchor="end" class="mono" font-size="12" letter-spacing="1.5" fill="#f1f1f5" fill-opacity=".6">JUN 2024 - SEP 2024</text>
-<text x="74" y="276" class="body" font-weight="600" font-size="15" fill="#ffe500">Full-Stack Software Engineer</text>
-<text x="74" y="304" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">Developed and optimized 5+ e-commerce features across the MERN stack (MongoDB, Express.js, React, Node.js), including</text>
+<text x="74" y="276" class="body" font-weight="600" font-size="15" fill="#00ff7f">Full-Stack Software Engineer</text>
+<text x="74" y="304" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">Developed and optimized 5+ e-commerce features across the `MERN stack (MongoDB, Express.js, React, Node.js)`, including</text>
 <text x="74" y="324" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">product catalog, authentication, cart, checkout, and order-management workflows, improving end-to-end application</text>
-<text x="74" y="344" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">functionality. Reduced P95 API latency by 35% for frequently accessed product and catalog endpoints by implementing...</text>
+<text x="74" y="344" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".78">functionality. Reduced API latency for frequently accessed product and catalog endpoints by implementing `Redis...</text>
 </svg>

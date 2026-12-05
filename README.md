@@ -35,11 +35,11 @@
 
 <img src="generated/section-experience.svg?v=bcef9757" width="100%" alt="Experience">
 
-<img src="generated/experience.svg?v=e0ae8d12" width="100%" alt="Experience timeline">
+<img src="generated/experience.svg?v=02429201" width="100%" alt="Experience timeline">
 
 <img src="generated/section-activity.svg?v=d67e8479" width="100%" alt="GitHub activity">
 
-<img src="generated/activity.svg?v=0bffadea" width="100%" alt="GitHub activity">
+<img src="generated/activity.svg?v=e73ebeed" width="100%" alt="GitHub activity">
 
 <div align="center">
 
