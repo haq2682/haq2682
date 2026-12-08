@@ -62,12 +62,10 @@
 <text x="144" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#ffe500">APACHE NIFI</text></g>
 <g><rect x="240" y="420" width="77" height="23" fill="#ffe500" fill-opacity=".09" stroke="#ffe500" stroke-opacity=".5"/>
 <text x="249" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#ffe500">MINIO S3</text></g>
-<g><rect x="22" y="449" width="129" height="23" fill="#ffe500" fill-opacity=".09" stroke="#ffe500" stroke-opacity=".5"/>
-<text x="31" y="463" class="mono" font-size="11" letter-spacing=".8" fill="#ffe500">GOOGLE BIGQUERY</text></g>
-<g><rect x="157" y="449" width="107" height="23" fill="#ffe500" fill-opacity=".09" stroke="#ffe500" stroke-opacity=".5"/>
-<text x="166" y="463" class="mono" font-size="11" letter-spacing=".8" fill="#ffe500">APACHE SPARK</text></g>
-<g><rect x="270" y="449" width="92" height="23" fill="#ffe500" fill-opacity=".09" stroke="#ffe500" stroke-opacity=".5"/>
-<text x="279" y="463" class="mono" font-size="11" letter-spacing=".8" fill="#ffe500">DATABRICKS</text></g>
+<g><rect x="22" y="449" width="107" height="23" fill="#ffe500" fill-opacity=".09" stroke="#ffe500" stroke-opacity=".5"/>
+<text x="31" y="463" class="mono" font-size="11" letter-spacing=".8" fill="#ffe500">APACHE SPARK</text></g>
+<g><rect x="135" y="449" width="70" height="23" fill="#ffe500" fill-opacity=".09" stroke="#ffe500" stroke-opacity=".5"/>
+<text x="144" y="463" class="mono" font-size="11" letter-spacing=".8" fill="#ffe500">+2 MORE</text></g>
 <polygon points="476,260 900,260 900,482 886,496 462,496 462,274" fill="#15f4ee" fill-opacity=".05" stroke="#15f4ee" stroke-opacity=".55" stroke-width="1.2"/>
 <path d="M874 264h22v10 M466 482v10h22" fill="none" stroke="#15f4ee" stroke-width="2"/>
 <line x1="484" y1="260" x2="546" y2="260" stroke="#15f4ee" stroke-width="3"/>
@@ -80,12 +78,12 @@
 <text x="493" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">LINUX</text></g>
 <g><rect x="545" y="420" width="48" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
 <text x="554" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">BASH</text></g>
-<g><rect x="599" y="420" width="70" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
-<text x="608" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">ANSIBLE</text></g>
-<g><rect x="675" y="420" width="40" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
-<text x="684" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">GIT</text></g>
-<g><rect x="721" y="420" width="62" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
-<text x="730" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">GITHUB</text></g>
-<g><rect x="789" y="420" width="62" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
-<text x="798" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">DOCKER</text></g>
+<g><rect x="599" y="420" width="40" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
+<text x="608" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">GIT</text></g>
+<g><rect x="645" y="420" width="62" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
+<text x="654" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">GITHUB</text></g>
+<g><rect x="713" y="420" width="62" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
+<text x="722" y="434" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">DOCKER</text></g>
+<g><rect x="484" y="449" width="166" height="23" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
+<text x="493" y="463" class="mono" font-size="11" letter-spacing=".8" fill="#15f4ee">GITHUB ACTIONS CI/CD</text></g>
 </svg>

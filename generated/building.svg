@@ -21,16 +21,16 @@
 <text x="239" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">AGILE</text></g>
 <g><rect x="287" y="110" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
 <text x="296" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">POSTGRESQL</text></g>
-<g><rect x="378" y="110" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="387" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">DJANGO</text></g>
-<g><rect x="442" y="110" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="451" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
-<g><rect x="533" y="110" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="542" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
+<g><rect x="378" y="110" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="387" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
+<g><rect x="421" y="110" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="430" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
+<g><rect x="512" y="110" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="521" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">DJANGO</text></g>
 <g><rect x="576" y="110" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
 <text x="585" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB</text></g>
 <g><rect x="640" y="110" width="72" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="649" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+17 MORE</text></g>
+<text x="649" y="123" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+16 MORE</text></g>
 <line x1="24" y1="150" x2="876" y2="150" stroke="#f1f1f5" stroke-opacity=".08"/>
 <g><rect x="24" y="168" width="68" height="22.5" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
 <text x="33" y="181.5" class="mono" font-size="10.5" letter-spacing=".8" fill="#15f4ee">PLANNED</text></g>
@@ -40,20 +40,20 @@
 <text x="230" y="232" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".82">clickable map of the code. The second is an &quot;Ask the code&quot; chat whose answers always cite the exact...</text>
 <g><rect x="230" y="246" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
 <text x="239" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">PYTHON</text></g>
-<g><rect x="294" y="246" width="52" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="303" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">SCRUM</text></g>
-<g><rect x="351" y="246" width="66" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="360" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">FASTAPI</text></g>
-<g><rect x="422" y="246" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="431" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
-<g><rect x="513" y="246" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="522" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
-<g><rect x="556" y="246" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="565" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB</text></g>
-<g><rect x="620" y="246" width="154" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="629" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB ACTIONS CI/CD</text></g>
-<g><rect x="779" y="246" width="72" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="788" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+25 MORE</text></g>
+<g><rect x="294" y="246" width="66" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="303" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">FASTAPI</text></g>
+<g><rect x="365" y="246" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="374" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
+<g><rect x="408" y="246" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="417" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
+<g><rect x="499" y="246" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="508" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB</text></g>
+<g><rect x="563" y="246" width="154" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="572" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB ACTIONS CI/CD</text></g>
+<g><rect x="722" y="246" width="66" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="731" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">NODE.JS</text></g>
+<g><rect x="793" y="246" width="72" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="802" y="259" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+22 MORE</text></g>
 <line x1="24" y1="286" x2="876" y2="286" stroke="#f1f1f5" stroke-opacity=".08"/>
 <g><rect x="24" y="304" width="68" height="22.5" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
 <text x="33" y="317.5" class="mono" font-size="10.5" letter-spacing=".8" fill="#15f4ee">PLANNED</text></g>
@@ -65,18 +65,16 @@
 <text x="239" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">PYTHON</text></g>
 <g><rect x="294" y="382" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
 <text x="303" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">POSTGRESQL</text></g>
-<g><rect x="385" y="382" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="394" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">KANBAN</text></g>
-<g><rect x="449" y="382" width="100" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="458" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">SCIKIT-LEARN</text></g>
-<g><rect x="554" y="382" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="563" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">DJANGO</text></g>
-<g><rect x="618" y="382" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="627" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
-<g><rect x="709" y="382" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="718" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
-<g><rect x="752" y="382" width="72" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="761" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+23 MORE</text></g>
+<g><rect x="385" y="382" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="394" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
+<g><rect x="428" y="382" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="437" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
+<g><rect x="519" y="382" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="528" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">DJANGO</text></g>
+<g><rect x="583" y="382" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="592" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB</text></g>
+<g><rect x="647" y="382" width="72" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="656" y="395" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+20 MORE</text></g>
 <line x1="24" y1="422" x2="876" y2="422" stroke="#f1f1f5" stroke-opacity=".08"/>
 <g><rect x="24" y="440" width="68" height="22.5" fill="#15f4ee" fill-opacity=".09" stroke="#15f4ee" stroke-opacity=".5"/>
 <text x="33" y="453.5" class="mono" font-size="10.5" letter-spacing=".8" fill="#15f4ee">PLANNED</text></g>
@@ -86,20 +84,16 @@
 <text x="230" y="504" class="body" font-size="14.5" fill="#f1f1f5" fill-opacity=".82">minutes. It combines open data from the World Bank, WHO, the UN and the IMF into one clean...</text>
 <g><rect x="230" y="518" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
 <text x="239" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">PYTHON</text></g>
-<g><rect x="294" y="518" width="52" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="303" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">SCRUM</text></g>
-<g><rect x="351" y="518" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="360" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">POSTGRESQL</text></g>
-<g><rect x="442" y="518" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="451" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">PANDAS</text></g>
-<g><rect x="506" y="518" width="66" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="515" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">FASTAPI</text></g>
-<g><rect x="577" y="518" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="586" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
-<g><rect x="668" y="518" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="677" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
-<g><rect x="711" y="518" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="720" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB</text></g>
-<g><rect x="775" y="518" width="72" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
-<text x="784" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+25 MORE</text></g>
+<g><rect x="294" y="518" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="303" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">POSTGRESQL</text></g>
+<g><rect x="385" y="518" width="66" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="394" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">FASTAPI</text></g>
+<g><rect x="456" y="518" width="38" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="465" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GIT</text></g>
+<g><rect x="499" y="518" width="86" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="508" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">TYPESCRIPT</text></g>
+<g><rect x="590" y="518" width="59" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="599" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">GITHUB</text></g>
+<g><rect x="654" y="518" width="72" height="22" fill="#a640ff" fill-opacity=".09" stroke="#a640ff" stroke-opacity=".5"/>
+<text x="663" y="531" class="mono" font-size="10" letter-spacing=".8" fill="#a640ff">+21 MORE</text></g>
 </svg>
