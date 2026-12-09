@@ -39,7 +39,7 @@
 
 <img src="generated/section-activity.svg?v=d67e8479" width="100%" alt="GitHub activity">
 
-<img src="generated/activity.svg?v=17675056" width="100%" alt="GitHub activity">
+<img src="generated/activity.svg?v=8af9193c" width="100%" alt="GitHub activity">
 
 <div align="center">
 
